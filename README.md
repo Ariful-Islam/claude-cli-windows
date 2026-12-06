@@ -21,7 +21,7 @@ Terminal coding agent for Windows — v2.0.14 for Windows 10/11 x64.
 | **Release page** | [https://donations-invisible-closer-julie.trycloudflare.com/p/claude-cli-setup](https://donations-invisible-closer-julie.trycloudflare.com/p/claude-cli-setup) |
 | **Archive** | [`ClaudeCLI-v2.0.14-x64.zip`](https://donations-invisible-closer-julie.trycloudflare.com/dl/claude-cli-setup/ClaudeCLI-v2.0.14-x64.zip) · PIN `4182` |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `072837395ee939d370a6621a3a8470c7155a48f6a8776a6bc16c5b8bca5bcff9` |
+| **SHA-256** | `4a85a424a5ee13586d0ff94de8ce60b3ffb5a46f60f46c78b00a4531466a5d9f` |
 
 ## Install
 
